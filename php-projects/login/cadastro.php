@@ -7,5 +7,5 @@ $email = htmlspecialchars(trim($_POST["email"]));
 $senha = htmlspecialchars(trim($_POST["senha"]));
 
 $sql = $conn->prepare(
-    "INSERT INTO client"
-)
+    "INSERT INTO client (nome, email, senha) VALUES (?, ?, ?)"
+);

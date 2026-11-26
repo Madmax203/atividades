@@ -49,12 +49,20 @@ class Alunos{
     public function getNotas(){
         return array($this->nota1, $this->nota2, $this->nota3, $this->nota4);
     }
+
 }
 
 $aluno1 = new Alunos();
-$aluno1->setNome("João");
-$aluno1->setMatricula("123456");
-$aluno1->setNotas(8, 7, 9, 8);
+$aluno1->setNome("Marcos");
+$aluno1->setMatricula("423562");
+$aluno1->setNotas(6, 7, 9, 6);
 $media1 = $aluno1->calcularMedia();
+
+echo "Nome: " . $aluno1->getNome() . "\n";
+echo "Matricula: " . $aluno1->getMatricula() . "\n";
+echo "Notas: " . implode(", ", $aluno1->getNotas()) . "\n";
+echo "Média: " . $aluno1->calcularMedia() . "\n";
+
+
 
 ?>

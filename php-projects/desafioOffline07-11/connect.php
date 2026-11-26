@@ -4,7 +4,7 @@
 $host = "localhost";
 $username = "root";
 $password = "";
-$database ="online";
+$database ="online"; 
 
 $conn = new mysqli(
     $host,

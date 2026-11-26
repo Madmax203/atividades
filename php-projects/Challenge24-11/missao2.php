@@ -29,7 +29,7 @@ $aluno1 = new Aluno();
 
 $aluno1->setNome("Marcos");
 
-$aluno1->setCurso("Historia")
+$aluno1->setCurso("Historia");
 
 echo "Nome: " . $aluno1->getNome() . "\n";
 echo "Curso: " . $aluno1->getCurso() . "\n";
