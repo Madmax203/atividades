@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f0f2f5;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .login {
+            width: 100%;
+            max-width: 360px;
+            margin: 16px;
+            padding: 32px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .login h1 {
+            margin: 0 0 24px;
+            text-align: center;
+            font-size: 1.5rem;
+            color: #222;
+        }
+
+        .login label {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 0.9rem;
+            color: #444;
+        }
+
+        .login input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+
+        .login input:focus {
+            outline: none;
+            border-color: #0d6efd;
+        }
+
+        .login button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 4px;
+            background: #0d6efd;
+            color: #fff;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        .login button:hover {
+            background: #0b5ed7;
+        }
+    </style>
+</head>
+<body>
+
+    <form class="login" action="salvar.php" method="POST">
+        <h1>Login</h1>
+
+        <label for="disciplina">Disciplina</label>
+        <input type="text" id="disciplina" name="disciplina" placeholder="Digite a disciplina" required>
+
+        <label for="duracao">Duração</label>
+        <input type="text" id="duracao" name="duracao" placeholder="Digite a duração" required>
+
+        <label for="professor">Professor</label>
+        <input type="text" id="professor" name="professor" placeholder="Digite o nome do professor" required>
+
+        <label for="horario">Horário</label>
+        <input type="time" id="horario" name="horario" placeholder="Digite o horário" required>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+</body>
+</html>
