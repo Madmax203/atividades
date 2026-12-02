@@ -1,4 +1,9 @@
-
+<?php
+    session_start();
+    if (!isset($_SESSION['csrf_token'])) {
+        $_SESSION['csrf_token'] = bin2hex(random_bytes(32));
+    }
+?>
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -6,10 +11,12 @@
     <title>Cadastro Seguro</title>
 </head>
 <body>
-
+    
     <h2>Cadastro de Usuário</h2>
 
     <form action="insert.php" method="POST">
+        
+        <input type="hidden" name="csrf_token" value="<?php echo $_SESSION['csrf_token']; ?>">
 
         <label>Nome:</label>
         <input type="text" name="nome" required>

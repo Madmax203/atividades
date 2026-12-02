@@ -39,6 +39,11 @@ class Usuario {
     }
 }
 
+  
+if (!isset($_POST['csrf_token']) || $_POST['csrf_token'] !== $_SESSION['csrf_token']) {
+    die('Token CSRF inválido');
+}
+
 $usuario1 = new Usuario();
 $usuario1->setNome($_POST['nome']);
 $usuario1->setEmail($_POST['email']);
