@@ -1,0 +1,23 @@
+ATIVIDADES PHP + MYSQL
+
+Cada pasta contém:
+- index.php: formulário inicial
+- config.php: conexão MySQL e criação automática do banco/tabela
+- dados.php: INSERT e SELECT
+
+COMO EXECUTAR
+1. Inicie Apache e MySQL no XAMPP.
+2. Copie as quatro pastas para C:\\xampp\\htdocs\\
+3. Confira usuário e senha do MySQL em cada config.php (padrão XAMPP: root e senha vazia).
+4. Abra no navegador:
+   http://localhost/atividade1_dashboard_vendas/
+   http://localhost/atividade2_atualizador_estoque/
+   http://localhost/atividade3_chatbot_atendimento/
+   http://localhost/atividade4_monitoramento_webhook/
+
+Os bancos e tabelas são criados automaticamente ao abrir cada atividade.
+
+IMPORTANTE SOBRE O ESCOPO
+Este é o primeiro protótipo didático: os formulários inserem dados manualmente.
+Ainda não há integração real com API Magalu, leitura de CSV, IA ou recebimento HTTP real de webhook.
+Na atividade 2, cada envio registra uma nova linha de estoque; não atualiza automaticamente um produto existente.
